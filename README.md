@@ -19,7 +19,7 @@ Tableau-based HR Analytics Dashboard analyzing employee attrition, demographics,
 
   Dashboard Interaction <a href="https://github.com/kalyanipawar892-lang/HR-Analytics-Dashboard/commit/29716d7a0805f2ef94b344ed6f07e5cbbd62b323#diff-78e9c5be04d0028834550b0bd768818fb7a3e3930d63fdac5a68aa342ae113c0">View Dashboard</a>
 
-  ##process
+  ## process
 - Collected and imported HR employee data into Tableau.
 - Cleaned and prepared the dataset by handling missing values and formatting fields.
 - Performed exploratory data analysis (EDA) to identify key workforce trends and attrition patterns.
